@@ -2,8 +2,8 @@
 
 ***
 
-Welcome to the **Artsy** wiki!
+# Welcome to the **Artsy** wiki!
 
-Contents
-* MVP
-* Schema
+## Contents
+### * MVP
+### * Schema
