@@ -9,3 +9,13 @@
 | session_token | string | not null, indexed, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+## product listing
+
+| column name | data type | details |
+|----------|:-------------:|------:|
+| id | integer | not null, primary key |
+| product_name | string | not null |
+| author_id | integer | not null, indexed, unique |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
