@@ -6,7 +6,7 @@
 
 ## Contents
 ### * [MVP](https://github.com/rmiglin/artsy/wiki/MVP)
-### * Schema
+### * [Schema](https://github.com/rmiglin/artsy/wiki/Schema)
 ### * Sample State
 ### * Frontend routes and components
 ### * Backend routes
