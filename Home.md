@@ -1,2 +1,2 @@
-![artsy logo](https://imgur.com/a/rZjFI3w)
+![artsy logo](https://i.imgur.com/G8FJGTm.png)
 Welcome to the **Artsy** wiki!
