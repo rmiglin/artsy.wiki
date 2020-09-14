@@ -12,15 +12,15 @@ Artsy is a clone of the e-commerce site Etsy that allows users to buy and self h
 * Users can view all product listings
 * Logged in users can create product listings
 * Logged in users can edit product listings
-### 4. Shopping Cart (09/21/20 — 2 days)
+### 4. Shopping Cart (09/27/20 — 2 days)
 * Users can add items into their shopping cart
 * Users can see the estimated delivery date for each item
 * Users can see an estimated cart total
-### 5. Comments/Reviews (09/21/20 — )
+### 5. Comments/Reviews (09/29/20 — 2 days)
 * Users can read comments/reviews on product listings
 * Logged in users can create reviews
 * Logged in users can edit reviews
-### 6. Search Product Listings (09/21/20 — )
+### 6. Search Product Listings (09/21/20 — 2 days)
 * Users can search for products by name
 * Users can filter by certain products
 ### 7. Production README (10/02/20 — 0 days)
