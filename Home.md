@@ -5,7 +5,7 @@
 # Welcome to the **Artsy** wiki!
 
 ## Contents
-### * MVP
+### * [MVP](https://github.com/rmiglin/artsy/wiki/MVP)
 ### * Schema
 ### * Sample State
 ### * Frontend routes and components
