@@ -17,6 +17,8 @@
 | id | integer | not null, primary key |
 | product_name | string | not null |
 | author_id | integer | not null, indexed, unique |
+| product_pic | string | not null |
+| price | integer | not null |
 | description | string | not null|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
