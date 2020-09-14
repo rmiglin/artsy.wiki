@@ -1,3 +1,3 @@
 ![artsy logo](https://i.imgur.com/G8FJGTm.png)
-`</br>`
+`<\br>`
 Welcome to the **Artsy** wiki!
