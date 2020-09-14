@@ -3,3 +3,7 @@
 ***
 
 Welcome to the **Artsy** wiki!
+
+Contents
+* MVP
+* Schema
