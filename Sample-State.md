@@ -76,34 +76,34 @@
         productsCarted: [2, 3],
       },
     },
-    comments/reviews: {
+    comments/ratings: {
       14: {
         id: 14,
         author_id: 30,
         product_id: 3,
         comment: "these pencil toppers fit even on my mechanical pencils! Loved them.",
-        review: 5,     
+        rating: 5,     
       },
       27: {
         id: 27,
         author_id: 20,
         product_id: 1,
         comment: "this rug help up well for a month but then started to show signs of fraying at the edges",
-        review: 4, 
+        rating: 4, 
       },
       68: {
         id: 68,
         author_id: 40,
         product_id: 1,
-        comment: ,
-        review: , 
+        comment: "I expected this rug to be made of much more durable material. Very disappointed with this purchase",
+        rating: 3, 
       },
       71: {
         id: 71,
         author_id: 40,
         product_id: 3,
-        comment: ,
-        review: , 
+        comment: "these are the cheap rubber that doesn't erase. DO NOT BUY!!!",
+        rating: 1, 
       },
     },
   },
@@ -112,7 +112,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    commentForm: ["Comment body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 20 }
 }
