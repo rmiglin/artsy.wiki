@@ -13,7 +13,7 @@
 ## product listing
 
 | column name | data type | details |
-|----------|:-------------:|------:|
+|----------|:-------------:|:------|
 | id | integer | not null, primary key |
 | product_name | string | not null |
 | seller_id | integer | not null, indexed, foreign key |
@@ -29,7 +29,7 @@
 ## shopping cart
 
 | column name | data type | details |
-|----------|:-------------:|------:|
+|----------|:-------------:|:------|
 | id | integer | not null, primary key |
 | shopper_id | integer | not null, indexed, foreign key |
 | total | integer | not null |
@@ -39,7 +39,7 @@
 ## comments/reviews
 
 | column name | data type | details |
-|----------|:-------------:|------:|
+|----------|:-------------:|:------|
 | id | integer | not null, primary key |
 | author_id | integer | not null, indexed, foreign key |
 | product_id | integer | not null, indexed, foreign key |
