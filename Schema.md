@@ -46,4 +46,5 @@
 | review | integer | not null |
 | comment | string | optional |
 
-*author_id references author
+*author_id references users
+*product_id references product listing
