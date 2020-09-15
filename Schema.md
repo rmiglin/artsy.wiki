@@ -43,14 +43,14 @@
 
 * shopper_id references users 
  
-## comments/reviews
+## comments/ratings
 
 | column name | data type | details |
 |----------|:-------------:|:------|
 | id | integer | not null, primary key |
 | author_id | integer | not null, indexed, foreign key |
 | product_id | integer | not null, indexed, foreign key |
-| review | integer | not null |
+| rating | integer | not null |
 | comment | string | optional |
 
 * author_id references users
