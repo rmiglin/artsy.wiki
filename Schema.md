@@ -38,7 +38,7 @@
 | column name | data type | details |
 |----------|:-------------:|:------|
 | id | integer | not null, primary key |
-| shopper_id | integer | not null, indexed, foreign key |
+| shopper_id | integer | not null, indexed, unique, foreign key |
 | total | integer | not null |
 
 * shopper_id references users 
