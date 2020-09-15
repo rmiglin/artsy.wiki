@@ -10,6 +10,10 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
+
 ## product listing
 
 | column name | data type | details |
@@ -17,13 +21,16 @@
 | id | integer | not null, primary key |
 | product_name | string | not null |
 | seller_id | integer | not null, indexed, foreign key |
+| cart_id | integer | optional, foreign key |
 | product_pic | string | optional |
 | price | integer | not null |
 | description | string | not null|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+* index on seller_id
 * seller_id references users
+* cart_id references shopping cart
 
 
 ## shopping cart
@@ -48,3 +55,4 @@
 
 * author_id references users
 * product_id references product listing
+* index on [:product_id, :author_id], unique: true
