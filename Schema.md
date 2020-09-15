@@ -23,7 +23,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-*seller_id references users
+* seller_id references users
 
 
 ## shopping cart
@@ -34,7 +34,7 @@
 | shopper_id | integer | not null, indexed, foreign key |
 | total | integer | not null |
 
-*shopper_id references users 
+* shopper_id references users 
  
 ## comments/reviews
 
@@ -46,5 +46,5 @@
 | review | integer | not null |
 | comment | string | optional |
 
-*author_id references users
-*product_id references product listing
+* author_id references users
+* product_id references product listing
