@@ -9,4 +9,4 @@
 ### * [Schema](https://github.com/rmiglin/artsy/wiki/Schema)
 ### * [Sample State](https://github.com/rmiglin/artsy/wiki/Sample-State)
 ### * [Frontend routes and components](https://github.com/rmiglin/artsy/wiki/Frontend-routes-and-components)
-### * Backend routes
+### * [Backend routes](https://github.com/rmiglin/artsy/wiki/Backend-routes)
