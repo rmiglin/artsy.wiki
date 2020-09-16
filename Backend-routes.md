@@ -27,7 +27,8 @@
 * DELETE /api/sotre/:product_id/:comment_id - deletes a comment
 
 # cart
-* GET /api/
+* GET /api/cart/:user_id - returns cart with items
+* PATCH /api/car/:user_id - edits cart
 
 
 
