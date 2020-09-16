@@ -7,23 +7,23 @@ Artsy components will be organized as:
 
 With the main contents being:
 * /
-** Splash
+  * Splash
 * /login
-** SessionForm
+  * SessionForm
 * /signup
-** SessionForm
+  * SessionForm
 * /store
-** StoreIndex
-*** ProductListing
+  * StoreIndex
+    * ProductListing
 * /store/:productId/:userId/new
-** SellerListingForm
+  * SellerListingForm
 * /store/:productId/:userId/edit
-** SellerListingForm
-*** Comments
+  * SellerListingForm
+    * Comments
 * /comments/new
-** CommentsForm
+  * CommentsForm
 * /cart/:userId
-** CartedItems
+  * CartedItems
 * /cart/:userId/edit
 
 
