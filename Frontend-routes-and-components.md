@@ -1,9 +1,9 @@
 Artsy components will be organized as:
 * Root
   * App
-* * * NavBar
-* * * (main component goes here)
-* * * Footer
+    * NavBar
+    * (main component goes here)
+    * Footer
 
 With the main contents being:
 * /
