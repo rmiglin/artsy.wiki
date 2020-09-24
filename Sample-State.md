@@ -10,7 +10,7 @@
         product_pic: "./images/rug1.jpg",
         price: 300,
         description: "this beautiful rug woven with 164 count thread will look good in any living space", 
-        commentsIds: [27, 68],
+        reviewIds: [27, 68],
       },
       2: {
         id: 2,
@@ -20,7 +20,7 @@
         product_pic: "./images/claypot.jpg",
         price: 45,
         description: "kiln glazed 8in clay pot for plants and decor", 
-        commentsIds: [],
+        reviewIds: [],
       },
       3: {
         id: 3,
@@ -30,7 +30,7 @@
         product_pic: "./images/rug1.jpg",
         price: 10,
         description: "these zany rubbers go great on any #2 pencil", 
-        commentsIds: [14, 71],
+        reviewIds: [14, 71],
       },
     },
     users: {
@@ -76,7 +76,7 @@
         productsCarted: [2, 3],
       },
     },
-    comments/ratings: {
+    reviews: {
       14: {
         id: 14,
         author_id: 30,
