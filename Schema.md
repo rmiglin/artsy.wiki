@@ -21,7 +21,6 @@
 | id | integer | not null, primary key |
 | product_name | string | not null |
 | seller_id | integer | not null, indexed, foreign key |
-| product_pic | string | optional |
 | price | integer | not null |
 | description | string | not null|
 | created_at | datetime | not null |
