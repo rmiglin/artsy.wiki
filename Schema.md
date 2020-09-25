@@ -21,7 +21,6 @@
 | id | integer | not null, primary key |
 | product_name | string | not null |
 | seller_id | integer | not null, indexed, foreign key |
-| cart_id | integer | optional, foreign key |
 | product_pic | string | optional |
 | price | integer | not null |
 | description | string | not null|
@@ -30,7 +29,6 @@
 
 * index on seller_id
 * seller_id references users
-* cart_id references shopping cart
 
 
 ## shopping cart
