@@ -40,7 +40,7 @@
 
 * shopper_id references users 
  
-## comments/ratings
+## reviews
 
 | column name | data type | details |
 |----------|:-------------:|:------|
