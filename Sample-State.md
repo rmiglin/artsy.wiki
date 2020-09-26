@@ -34,23 +34,17 @@
       20: {
         id: 20,
         username: "crafty_karen",
-        cartId: 20,
-        sellingProductsId: [3],
-        authoredComments: [27],       
+        sellingProductsId: [3],       
       },
       30: {
         id: 30,
         username: "rogue_warrior7",
-        cartId: 30,
-        sellingProductsId: [1, 2],
-        authoredComments: [14],   
+        sellingProductsId: [1, 2],   
       },
       40: {
         id: 40,
         username: "john_the_blonder",
-        cartId: 40,
-        sellingProductsId: [],
-        authoredComments: [68, 71],   
+        sellingProductsId: [], 
       },
     },
     shopping cart: {
