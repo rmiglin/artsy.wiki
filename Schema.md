@@ -14,7 +14,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-## product list
+## products
 
 | column name | data type | details |
 |----------|:-------------:|:------|
@@ -22,7 +22,7 @@
 | product_name | string | not null |
 | seller_id | integer | not null, indexed, foreign key |
 | price | integer | not null |
-| description | string | not null|
+| description | text | not null|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
