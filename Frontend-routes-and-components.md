@@ -12,12 +12,11 @@ With the main contents being:
   * SessionForm
 * /signup
   * SessionForm
-* /store
-  * StoreIndex
-    * ProductListing
-* /store/:productId/:userId/new
+* /products
+  * ProductIndex
+* /products/:productId/:userId/new
   * SellerListingForm
-* /store/:productId/:userId/edit
+* /products/:productId/:userId/edit
   * SellerListingForm
     * Comments
 * /comments/new
