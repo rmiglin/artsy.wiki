@@ -21,15 +21,12 @@
 * PATCH /api/products/:product_id - edit a product 
 * DELETE /api/products/:product_id - remove a product
 
-# comments
-* POST /api/store/:product_id/comments - creates a comment
-* PATCH /api/store/:comment_id - edits a comment
-* DELETE /api/store/:comment_id - deletes a comment
+# reviews
+* GET /api/products/:product_id/comments - see product comments
+* POST /api/products/:product_id/comments - creates a comment
+* PATCH /api/comments/:comment_id - edits a comment
+* DELETE /api/comments/:comment_id - deletes a comment
 
 # cart
-* GET /api/cart/:user_id - returns cart with items
-* PATCH /api/car/:user_id - edits cart
-
-
-
-
+* GET /api/carts/:shopper_id - returns items in cart
+* PATCH /api/carts/:shopper_id - edits cart
