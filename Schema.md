@@ -48,7 +48,7 @@
 | author_id | integer | not null, indexed, foreign key |
 | product_id | integer | not null, indexed, foreign key |
 | rating | integer | not null |
-| comment | string | optional |
+| comment | text | optional |
 
 * author_id references users
 * product_id references product listing
